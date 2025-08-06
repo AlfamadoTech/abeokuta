@@ -1,2 +1,3 @@
 we are learning AI Engineering and AI development
-# abeokuta
+# Abeokuta
+Learning different states file can be in Git
